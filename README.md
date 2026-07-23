@@ -1,9 +1,9 @@
 # Salary Prediction using Polynomial Regression
 
-Name:- Uday Pratap Singh
-Reg.no. 23BAI10540
-Application No:- IN26011163
-Batch:- 1(A)
+**Name:-** Uday Pratap Singh
+**Reg.no.** 23BAI10540
+**Application No:-** IN26011163
+**Batch:-** 1(A)
 
 
 
