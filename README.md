@@ -88,9 +88,9 @@ The Polynomial Regression model successfully captured the non-linear relationshi
 
 | Metric                    | Value                       |
 | ------------------------- | --------------------------- |
-| Mean Absolute Error (MAE) | |
-| Mean Squared Error (MSE)  | |
-| R² Score                  | |
+| Mean Absolute Error (MAE) | 70635.25 |
+| Mean Squared Error (MSE)  | 6263853282.86 |
+| R² Score                  | 0.8763 |
 
 ### Observations
 
